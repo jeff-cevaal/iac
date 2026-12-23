@@ -4,4 +4,3 @@ Infrastucture as Code project
 - n8n
 - CloudNativePG
 - Hardening Kubernetes
-- Telegram
